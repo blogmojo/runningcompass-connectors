@@ -16,7 +16,7 @@ In Kiro's Powers panel, select **Add Custom Power**, choose the option to import
 
 ## Google Antigravity
 
-Add this entry to the existing `mcpServers` object in `~/.gemini/config/mcp_config.json` or the project-level `.agents/mcp_config.json`:
+Open `~/.gemini/config/mcp_config.json` for global settings or `.agents/mcp_config.json` for the workspace. The following is a complete example for a new file. For an existing file, merge only the `runningcompass` entry into its `mcpServers` object (create that object if it does not exist), keeping all other servers and settings:
 
 ```json
 {
@@ -30,7 +30,9 @@ Add this entry to the existing `mcpServers` object in `~/.gemini/config/mcp_conf
 
 ## Cline
 
-In Cline, open **MCP Servers** and use **Remote Servers** to add `https://mcp.runningcompass.com/mcp` with the **Streamable HTTP** transport. Alternatively, add the following under `mcpServers` in Cline's MCP settings:
+In the Cline VS Code extension, open **MCP Servers**, select **Remote Servers**, and add `https://mcp.runningcompass.com/mcp` with the **Streamable HTTP** transport. To edit the extension's settings JSON instead, open **MCP Servers** > **Configure** > **Configure MCP Servers**.
+
+The Cline CLI uses `~/.cline/data/settings/cline_mcp_settings.json` unless `CLINE_MCP_SETTINGS_PATH` overrides it. The following is a complete example for a new settings file. For an existing file, merge only the `runningcompass` entry into its `mcpServers` object (create that object if it does not exist), keeping all other servers and settings:
 
 ```json
 {
