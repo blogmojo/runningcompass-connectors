@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "runningcompass",
+  "version": "1.0.0",
+  "description": "Search the public RunningCompass race calendar and look up event details in English or German.",
+  "author": {
+    "name": "Finn Hillebrandt",
+    "email": "info@blogmojo.de",
+    "url": "https://www.runningcompass.com/en/imprint"
+  },
+  "keywords": [
+    "RunningCompass",
+    "running events",
+    "race calendar",
+    "marathon search",
+    "Laufkalender"
+  ],
+  "license": "MIT"
+}

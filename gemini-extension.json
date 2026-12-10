@@ -1,0 +1,11 @@
+{
+  "name": "runningcompass-gemini-extension",
+  "version": "1.0.0",
+  "description": "Find running events and read public race details with RunningCompass.",
+  "mcpServers": {
+    "runningcompass": {
+      "httpUrl": "https://mcp.runningcompass.com/mcp",
+      "timeout": 30000
+    }
+  }
+}
