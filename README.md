@@ -47,6 +47,6 @@ The `search_events` tool searches the public catalogue; `get_event` retrieves ev
 
 [Support](https://mcp.runningcompass.com/support) · [Privacy notice](https://mcp.runningcompass.com/privacy) · [Terms](https://mcp.runningcompass.com/terms) · [Imprint](https://www.runningcompass.com/en/imprint)
 
-The [MIT license](LICENSE) covers the distribution files in this repository. It does not license the hosted service or its event catalogue, which are governed by the terms and applicable source rights.
+The [MIT license](LICENSE) covers the distribution files in this repository. It does not license the hosted service or its event catalogue, which are governed by the terms and applicable source rights. The icon includes a compass from Phosphor Icons; its [MIT license](assets/phosphor-LICENSE.txt) is included.
 
 This project is maintained by RunningCompass. Google, Gemini, Kiro and Cline are trademarks of their respective owners.
