@@ -4,7 +4,7 @@ Find running and endurance events and retrieve their public details with the [Ru
 
 ## ChatGPT and Codex plugin
 
-[Download the current plugin ZIP](https://raw.githubusercontent.com/blogmojo/runningcompass-connectors/main/downloads/runningcompass-chatgpt-plugin.zip). The public ChatGPT directory submission is pending.
+[Download the current plugin ZIP](https://raw.githubusercontent.com/blogmojo/runningcompass-connectors/main/downloads/runningcompass-chatgpt-plugin.zip). No public ChatGPT directory submission has been made. At the last check, OpenAI's developer identity verification blocked the plugin upload.
 
 SHA-256: `69ff7ead647ef398aead9fa1a1cb16299439231b90162a6e18d0a94ab9e96def`
 
