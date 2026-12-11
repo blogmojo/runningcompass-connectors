@@ -1,6 +1,6 @@
 # RunningCompass connectors
 
-Find running and endurance events and retrieve their public details with the RunningCompass MCP server. The server requires no RunningCompass account or API key. The connectors provide read-only access: they cannot register participants, make payments, or manage accounts.
+Find running and endurance events and retrieve their public details with the [RunningCompass](https://www.runningcompass.com/) MCP server. The server requires no RunningCompass account or API key. The connectors provide read-only access: they cannot register participants, make payments, or manage accounts.
 
 ## Gemini CLI
 
