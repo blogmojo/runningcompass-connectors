@@ -2,6 +2,12 @@
 
 Find running and endurance events and retrieve their public details with the [RunningCompass](https://www.runningcompass.com/) MCP server. The server requires no RunningCompass account or API key. The connectors provide read-only access: they cannot register participants, make payments, or manage accounts.
 
+## ChatGPT and Codex plugin
+
+[Download the current plugin ZIP](https://raw.githubusercontent.com/blogmojo/runningcompass-connectors/main/downloads/runningcompass-chatgpt-plugin.zip). The public ChatGPT directory submission is pending.
+
+SHA-256: `69ff7ead647ef398aead9fa1a1cb16299439231b90162a6e18d0a94ab9e96def`
+
 ## Gemini CLI
 
 ```sh
